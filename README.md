@@ -7,10 +7,11 @@
 
 ## 🎥 Preview
 
-> 🎬 See Coder Greet in action — smooth animation, motivational quotes, and daily coding energy!  
-> *(Recorded with [Asciinema](https://asciinema.org))*  
+🎬 **See ShellGreets in action** — watch the smooth boot animation, motivational quotes, and developer energy come alive in your terminal.  
+_(Recorded with [Asciinema](https://asciinema.org))_
 
-[![asciicast](https://asciinema.org/a/abcdef123.svg)](https://asciinema.org/a/BsM7EyYjc5pOCnscR8mrZRwLi)
+[![asciicast](https://asciinema.org/a/BsM7EyYjc5pOCnscR8mrZRwLi.svg)](https://asciinema.org/a/BsM7EyYjc5pOCnscR8mrZRwLi)
+
 
 ---
 
