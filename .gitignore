@@ -1,0 +1,45 @@
+# Ignore system and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+
+# Ignore user-specific shell configs
+.zsh_history
+.zcompdump*
+.zsh_sessions
+.bash_history
+bash_logout
+bash_profile
+bashrc
+
+# Editor & IDE files
+.vscode/
+.idea/
+*.iml
+
+# Backups
+*.bak
+*.old
+
+# Logs
+*.log
+
+# Node-related (if editing scripts later)
+node_modules/
+dist/
+
+# Python-related (in case of tooling)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Temporary testing files
+test.sh
+playground/
